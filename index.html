@@ -1,106 +1,117 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AccessAble | Nora Giannetti</title>
-<meta name="description" content="ADA compliant doesn't mean easy to use. Accessibility consulting for hotels and businesses, speaking, and the Told Ya podcast.">
-<meta property="og:title" content="AccessAble | Nora Giannetti">
-<meta property="og:description" content="ADA compliant doesn't mean easy to use. Accessibility consulting for hotels and businesses, speaking, and the Told Ya podcast.">
-<meta property="og:image" content="https://accessableco.com/images/nora-speaking.jpg">
+<title>Refora &amp; Company</title>
+<meta name="description" content="Accessibility strategy and consulting for hotels and other businesses.">
+<link rel="canonical" href="https://accessableco.com/">
+<meta property="og:title" content="Refora &amp; Company">
+<meta property="og:description" content="Accessibility strategy and consulting for hotels and other businesses.">
+<meta property="og:image" content="https://accessableco.com/share.jpg">
+<meta property="og:url" content="https://accessableco.com/">
 <meta property="og:type" content="website">
-<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=48">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="building.webp">
+<link rel="stylesheet" href="site.css?v=1">
 </head>
-<body class="home">
-<script>document.documentElement.classList.add('js')</script>
+<body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="wrap nav">
-    <a class="brand" href="index.html" aria-label="AccessAble home"><span class="logo"></span></a>
-    <nav class="links" aria-label="Main">
-      <a href="about.html" data-nav="about">About Nora</a>
-      <a href="speaking.html" data-nav="speaking">Speaking</a>
-      <a href="consulting.html" data-nav="consulting">Consulting</a>
-      <a href="told-ya.html" data-nav="told-ya">Told Ya</a>
-      <a href="https://substack.com/@accessableco" target="_blank" rel="noopener">Substack <span aria-hidden="true">↗</span></a>
-    </nav>
-    <a class="btn btn-solid nav-cta" href="contact.html">Let's talk</a>
-    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
-  </div>
-  <div class="drawer" id="drawer" hidden>
-    <nav class="wrap" aria-label="Mobile">
-      <a href="index.html">Home</a>
-      <a href="about.html">About Nora</a>
-      <a href="speaking.html">Speaking</a>
-      <a href="consulting.html">Consulting</a>
-      <a href="told-ya.html">Told Ya</a>
-      <a href="https://substack.com/@accessableco" target="_blank" rel="noopener">Substack ↗</a>
-      <a class="btn btn-solid" href="contact.html">Let's talk</a>
+<header class="top dark" id="top">
+  <div class="in">
+    <a class="logo" href="index.html"><img src="logo-light.svg" width="616" height="114" alt="Refora &amp; Company, home"></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <ul>
+        <li class="has"><button class="t" aria-expanded="false">About</button>
+          <ul class="sub"><li><a href="about-refora.html">About Refora</a></li><li><a href="about-nora.html">About Nora</a></li></ul></li>
+        <li class="has"><button class="t" aria-expanded="false">Services</button>
+          <ul class="sub"><li><a href="services.html#assessments">Accessibility Assessments</a></li><li><a href="services.html#strategy">Accessibility Strategy &amp; Consulting</a></li><li><a href="services.html#training">Staff Training &amp; Education</a></li><li><a href="services.html#marketing">Inclusive Marketing &amp; Brand Strategy</a></li><li><a href="services.html#speaking">Speaking Engagements</a></li><li><a href="contact.html">Book a call</a></li></ul></li>
+        <li class="has"><button class="t" aria-expanded="false">Insights</button>
+          <ul class="sub"><li><a href="boston-report.html">Accessibility Cold Call Reports</a></li><li><a href="blog.html">Blog posts</a></li><li><a href="https://substack.com/@accessableco" target="_blank" rel="noopener">Substack</a></li></ul></li>
+        <li><a class="t" href="contact.html">Contact</a></li>
+      </ul>
     </nav>
   </div>
 </header>
-<link rel="stylesheet" href="pages.css?v=9">
-
 <main id="main">
-
-<!-- ═════════ HERO ═════════ -->
-<section class="o-hero" aria-labelledby="h-title">
-  <div class="wrap">
-    <div class="rv">
-      <h1 class="o-h1 h-gold" id="h-title">If it only works on paper, it doesn't work.</h1>
-      <p class="o-lede">Accessibility consulting for hotels and businesses.</p>
-      <div class="o-actions">
-        <a class="o-btn" href="contact.html">Let's talk <span aria-hidden="true">→</span></a>
-      </div>
-    </div>
+<style>
+.hero{position:relative;min-height:max(620px,100svh);display:flex;align-items:center;background:linear-gradient(165deg,#0B182D,var(--navy) 45%,#2A4160);color:var(--cream);overflow:hidden}
+.hero>img{position:absolute;right:0;bottom:0;width:50%;height:86%;object-fit:cover;object-position:0 0}
+.hero .in{position:relative;width:100%;padding-block:120px 70px}
+.hero h1{font-style:italic;font-weight:400;font-size:clamp(50px,7.1vw,124px);line-height:1.02;letter-spacing:-.012em;text-wrap:initial}
+.hero h1 span{display:block}
+.hero p{margin-top:30px;font-size:clamp(17px,1.55vw,24px);line-height:1.4}
+.hero hr{width:clamp(110px,13vw,200px);margin-top:clamp(34px,5vw,64px);border:0;border-top:1px solid var(--cream)}
+@media(max-width:860px){.hero{align-items:flex-start}.hero .in{margin-block:0;padding-top:clamp(120px,19svh,170px)}.hero>img{width:100%;height:46%}}
+</style>
+<section class="hero dark">
+  <img src="building.webp" alt="">
+  <div class="in">
+    <h1><span>Rethink. Redefine.</span><span>Reimagine.</span></h1>
+    <p>Accessibility Strategy &amp; Consulting</p>
+    <hr>
   </div>
 </section>
 
-<!-- ═════════ WHAT I DO ═════════ -->
-<section class="o-sec o-cream h-do" aria-labelledby="h-do">
-  <div class="wrap">
-    <h2 class="o-tag rv" id="h-do">What I do</h2>
-    <ul class="h-rows rv">
-      <li><a href="consulting.html"><span class="h-name">Consulting</span><span class="h-line">Helping hotels and businesses see their space through a guest's eyes.</span><span class="h-go" aria-hidden="true">→</span></a></li>
-      <li><a href="speaking.html"><span class="h-name">Speaking</span><span class="h-line">Keynotes built on real stories, with takeaways your audience can use the next day.</span><span class="h-go" aria-hidden="true">→</span></a></li>
-      <li><a href="told-ya.html"><span class="h-name">Told Ya</span><span class="h-line">A weekly podcast for anyone who's been told no.</span><span class="h-go" aria-hidden="true">→</span></a></li>
-    </ul>
+<style>
+.say{padding-block:clamp(84px,11vw,170px) clamp(60px,7vw,110px)}
+.say .in{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,6vw,110px);align-items:end}
+.say p{font-size:clamp(17px,1.25vw,19px);max-width:34em}
+.rows{padding-bottom:clamp(84px,10vw,160px)}
+.rows li{border-top:1px solid var(--cement)}.rows li:last-child{border-bottom:1px solid var(--cement)}
+.rows a{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:6px clamp(28px,6vw,110px);align-items:center;padding:clamp(24px,2.6vw,40px) 0;position:relative;transition:color .3s}
+.rows a::before{content:"";position:absolute;inset:0 calc(50% - 50vw);background:var(--navy);opacity:0;transition:opacity .3s}
+.rows a>*{position:relative}
+.rows h3{font-size:clamp(30px,3.2vw,46px)}
+.rows a:hover,.rows a:focus-visible{color:var(--cream)}.rows a:hover::before,.rows a:focus-visible::before{opacity:1}
+@media(max-width:760px){.say .in,.rows a{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="say"><div class="in">
+  <h2>A BOLDER, MORE INCLUSIVE STANDARD</h2>
+  <p>Meeting the requirements is where most places stop. Refora &amp; Company helps hotels and businesses rethink how their space, service and marketing work for people with disabilities, then gives them a clear plan to get there.</p>
+</div></section>
+<section class="rows" aria-label="Services"><div class="in"><ul>
+  <li><a href="services.html#assessments"><h3>Accessibility Assessments</h3><p>Evaluating physical spaces, amenities, and the customer experience to identify accessibility barriers and provide actionable recommendations for improvement.</p></a></li>
+  <li><a href="services.html#strategy"><h3>Accessibility Strategy &amp; Consulting</h3><p>Developing customized strategies and implementation roadmaps to help businesses improve accessibility across their operations, services, and overall customer experience.</p></a></li>
+  <li><a href="services.html#training"><h3>Staff Training &amp; Education</h3><p>Educating employees on accessibility, inclusive customer service, and practical ways to better accommodate and serve customers with varying needs.</p></a></li>
+  <li><a href="services.html#marketing"><h3>Inclusive Marketing &amp; Brand Strategy</h3><p>Helping businesses better communicate, market, and showcase their accessibility through inclusive messaging, content, representation, and marketing strategies.</p></a></li>
+</ul></div></section>
+
+<style>
+.report{position:relative;background:var(--navy);color:var(--cream);overflow:hidden}
+.report svg{position:absolute;inset:0;width:100%;height:100%}
+.report .in{position:relative;padding-block:clamp(110px,14vw,220px)}
+.report h2{max-width:11em}.report p{max-width:31em;margin:26px 0 40px;font-size:clamp(17px,1.25vw,19px)}
+.talk{background:var(--cement)}
+.talk .in{display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between;padding-block:clamp(70px,8vw,130px)}
+</style>
+<section class="report dark">
+  <svg viewBox="0 0 1440 700" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#AAB6C0" stop-opacity=".05"/><stop offset="1" stop-color="#AAB6C0" stop-opacity=".3"/></linearGradient>
+    <linearGradient id="h" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#AAB6C0" stop-opacity=".08"/><stop offset="1" stop-color="#AAB6C0" stop-opacity=".26"/></linearGradient></defs>
+    <g stroke="#AAB6C0" stroke-opacity=".5"><path fill="url(#g)" d="M640 -20C930 70 1190 330 1290 720L1500 720C1420 330 1210 60 960 -20Z"/>
+    <path fill="url(#h)" d="M690 720C800 430 1080 235 1460 215L1460 400C1200 425 1020 540 940 720Z"/></g>
+  </svg>
+  <div class="in">
+    <h2>We called Boston hotels and asked about their accessible rooms.</h2>
+    <p>The Accessibility Cold Call Report shows what guests hear when they pick up the phone. It’s coming soon.</p>
+    <a class="btn" href="boston-report.html">Join the waitlist</a>
   </div>
 </section>
-
+<section class="talk"><div class="in">
+  <h2>Tell us about your space.</h2>
+  <a class="btn" href="contact.html">Let’s talk</a>
+</div></section>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="foot-top">
-      <div>
-        <span class="logo"></span>
-        <p class="foot-line">If it only works on paper, it doesn&rsquo;t work.</p>
-      </div>
-      <a class="btn btn-solid" href="contact.html">Let's talk</a>
-    </div>
-    <div class="foot-grid">
-      <nav aria-label="Footer">
-        <a href="about.html">About</a>
-        <a href="speaking.html">Speaking</a>
-        <a href="consulting.html">Consulting</a>
-        <a href="told-ya.html">Told Ya</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-      <nav aria-label="Elsewhere">
-        <a href="https://substack.com/@accessableco" target="_blank" rel="noopener">Substack ↗</a>
-        <a href="https://open.spotify.com/show/6p7uLs3DhibtHHBk8X5RID" target="_blank" rel="noopener">Spotify ↗</a>
-        <a href="https://www.instagram.com/accessableco" target="_blank" rel="noopener">Instagram ↗</a>
-        <a href="https://www.tiktok.com/@noragia" target="_blank" rel="noopener">TikTok ↗</a>
-        <a href="https://www.linkedin.com/in/nora-giannetti" target="_blank" rel="noopener">LinkedIn ↗</a>
-      </nav>
-    </div>
-    <p class="copy">© 2026 AccessAble</p>
-  </div>
-</footer>
-<script src="site.js?v=48" defer></script>
+<footer class="dark"><div class="in">
+  <div><img src="logo-light.svg" width="616" height="114" alt="Refora &amp; Company"><em>Rethink. Redefine. Reimagine.</em></div>
+  <ul><li><a href="about-refora.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="boston-report.html">Insights</a></li><li><a href="contact.html">Contact</a></li></ul>
+  <ul><li><a href="https://substack.com/@accessableco" target="_blank" rel="noopener">Substack</a></li><li><a href="https://www.linkedin.com/in/nora-giannetti" target="_blank" rel="noopener">LinkedIn</a></li></ul>
+  <ul><li><a href="https://www.instagram.com/accessableco" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@noragia" target="_blank" rel="noopener">TikTok</a></li></ul>
+  <small>© 2026 Refora &amp; Company</small>
+</div></footer>
+<script src="site.js?v=1"></script>
 </body>
 </html>
